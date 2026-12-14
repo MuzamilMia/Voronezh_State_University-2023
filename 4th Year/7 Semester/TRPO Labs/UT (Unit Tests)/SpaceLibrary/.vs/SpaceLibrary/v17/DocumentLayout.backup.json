@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\UT (Unit Tests)\\SpaceLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5DAF2A-5883-45FA-9AA1-B100E5B67D26}|SpaceLibrary.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\ut (unit tests)\\spacelibrary\\starshipcomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5DAF2A-5883-45FA-9AA1-B100E5B67D26}|SpaceLibrary.csproj|solutionrelative:starshipcomputer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{649254E3-6CCA-4ADC-A1C7-443E434A64CD}|..\\SpaceLibrary.Tests\\SpaceLibrary.Tests.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\ut (unit tests)\\spacelibrary.tests\\spacenavigationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5DAF2A-5883-45FA-9AA1-B100E5B67D26}|SpaceLibrary.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\ut (unit tests)\\spacelibrary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5DAF2A-5883-45FA-9AA1-B100E5B67D26}|SpaceLibrary.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpaceNavigationTests.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\UT (Unit Tests)\\SpaceLibrary.Tests\\SpaceNavigationTests.cs",
+              "RelativeDocumentMoniker": "..\\SpaceLibrary.Tests\\SpaceNavigationTests.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\UT (Unit Tests)\\SpaceLibrary.Tests\\SpaceNavigationTests.cs",
+              "RelativeToolTip": "..\\SpaceLibrary.Tests\\SpaceNavigationTests.cs",
+              "ViewState": "AgIAAJAAAABgzMzMzMwowJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T20:10:13.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StarshipComputer.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\UT (Unit Tests)\\SpaceLibrary\\StarshipComputer.cs",
+              "RelativeDocumentMoniker": "StarshipComputer.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\UT (Unit Tests)\\SpaceLibrary\\StarshipComputer.cs*",
+              "RelativeToolTip": "StarshipComputer.cs*",
+              "ViewState": "AgIAADYAAACAyMzMzMwgwDsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T20:01:23.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\UT (Unit Tests)\\SpaceLibrary\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\UT (Unit Tests)\\SpaceLibrary\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T20:01:09.256Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

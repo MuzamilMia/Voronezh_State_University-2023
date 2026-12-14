@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_False\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07E1552C-4C5D-4142-BC79-722A020CAAAB}|..\\Farm_O_True\\Farm_O_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\farm_o_true\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07E1552C-4C5D-4142-BC79-722A020CAAAB}|..\\Farm_O_True\\Farm_O_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\farm_o_true\\farmcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07E1552C-4C5D-4142-BC79-722A020CAAAB}|..\\Farm_O_True\\Farm_O_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\farm_o_true\\cow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07E1552C-4C5D-4142-BC79-722A020CAAAB}|..\\Farm_O_True\\Farm_O_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\farm_o_true\\chicken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9DBC72A-1E9C-4919-9E50-0EA1A74DDA54}|Farm_O_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\farm_o_false\\feedcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9DBC72A-1E9C-4919-9E50-0EA1A74DDA54}|Farm_O_False.csproj|solutionrelative:feedcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9DBC72A-1E9C-4919-9E50-0EA1A74DDA54}|Farm_O_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\farm_o_false\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9DBC72A-1E9C-4919-9E50-0EA1A74DDA54}|Farm_O_False.csproj|solutionrelative:animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9DBC72A-1E9C-4919-9E50-0EA1A74DDA54}|Farm_O_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\farm_o_false\\information.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B9DBC72A-1E9C-4919-9E50-0EA1A74DDA54}|Farm_O_False.csproj|solutionrelative:information.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07E1552C-4C5D-4142-BC79-722A020CAAAB}|..\\Farm_O_True\\Farm_O_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\farm_o_true\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9DBC72A-1E9C-4919-9E50-0EA1A74DDA54}|Farm_O_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\farm_o_false\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9DBC72A-1E9C-4919-9E50-0EA1A74DDA54}|Farm_O_False.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "information.txt",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_False\\information.txt",
+              "RelativeDocumentMoniker": "information.txt",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_False\\information.txt",
+              "RelativeToolTip": "information.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-07T08:13:28.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FarmCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_True\\FarmCalculator.cs",
+              "RelativeDocumentMoniker": "..\\Farm_O_True\\FarmCalculator.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_True\\FarmCalculator.cs",
+              "RelativeToolTip": "..\\Farm_O_True\\FarmCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T20:09:41.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Chicken.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_True\\Chicken.cs",
+              "RelativeDocumentMoniker": "..\\Farm_O_True\\Chicken.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_True\\Chicken.cs",
+              "RelativeToolTip": "..\\Farm_O_True\\Chicken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T20:09:12.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cow.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_True\\Cow.cs",
+              "RelativeDocumentMoniker": "..\\Farm_O_True\\Cow.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_True\\Cow.cs",
+              "RelativeToolTip": "..\\Farm_O_True\\Cow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T20:08:54.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_True\\Animal.cs",
+              "RelativeDocumentMoniker": "..\\Farm_O_True\\Animal.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_True\\Animal.cs",
+              "RelativeToolTip": "..\\Farm_O_True\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T20:07:45.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_True\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Farm_O_True\\Program.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_True\\Program.cs",
+              "RelativeToolTip": "..\\Farm_O_True\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T20:06:08.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FeedCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_False\\FeedCalculator.cs",
+              "RelativeDocumentMoniker": "FeedCalculator.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_False\\FeedCalculator.cs",
+              "RelativeToolTip": "FeedCalculator.cs",
+              "ViewState": "AgIAAAIAAAAAMjMzMzMbwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T19:57:35.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_False\\Animal.cs",
+              "RelativeDocumentMoniker": "Animal.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_False\\Animal.cs",
+              "RelativeToolTip": "Animal.cs",
+              "ViewState": "AgIAAAIAAAAAmZmZmZkuwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T19:57:14.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_False\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\Farm_O_False\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAABgzMzMzMwnwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T19:56:21.416Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

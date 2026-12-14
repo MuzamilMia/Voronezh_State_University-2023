@@ -1,0 +1,622 @@
+Server [localhost]:
+Database [postgres]: Computer_Courses
+Port [5432]:
+Username [postgres]:
+Password for user postgres:
+psql (17.4)
+Type "help" for help.
+
+Computer_Courses=# --- ===========================   Настройка журнала сообщений   ===========================
+
+Computer_Courses=# --==============  we are checking the current setting ==================
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=# SHOW logging_collector;
+ logging_collector
+-------------------
+ on
+(1 row)
+
+
+Computer_Courses=# SHOW log_directory;
+ log_directory
+---------------
+ log
+(1 row)
+
+
+Computer_Courses=# SHOW log_filename;
+          log_filename
+--------------------------------
+ postgresql-%Y-%m-%d_%H%M%S.log
+(1 row)
+
+
+Computer_Courses=# SHOW log_destination;
+ log_destination
+-----------------
+ stderr
+(1 row)
+
+
+Computer_Courses=#  ----------==== Finding the Catelog of data ===========
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=# SHOW data_directory;
+           data_directory
+-------------------------------------
+ C:/Program Files/PostgreSQL/17/data
+(1 row)
+
+
+Computer_Courses=# --=======================================Просмотр текущего содержимого журнала  ==================
+
+Computer_Courses=#
+Computer_Courses=# SELECT pg_ls_dir('log');
+            pg_ls_dir
+----------------------------------
+ postgresql-2025-05-09_013325.log
+ postgresql-2025-05-10_000000.log
+ postgresql-2025-05-13_000000.log
+ postgresql-2025-05-14_000000.log
+ postgresql-2025-05-16_092228.log
+ postgresql-2025-05-17_000000.log
+ postgresql-2025-05-20_000000.log
+ postgresql-2025-05-21_000000.log
+ postgresql-2025-05-22_000000.log
+ postgresql-2025-05-23_000000.log
+ postgresql-2025-05-26_000000.log
+ postgresql-2025-05-29_000000.log
+ postgresql-2025-05-30_000000.log
+ postgresql-2025-05-30_082735.log
+ postgresql-2025-05-31_000000.log
+ postgresql-2025-06-02_000000.log
+ postgresql-2025-06-03_000000.log
+ postgresql-2025-06-05_000000.log
+ postgresql-2025-06-08_000000.log
+ postgresql-2025-06-09_000000.log
+ postgresql-2025-06-10_000000.log
+ postgresql-2025-06-13_230632.log
+ postgresql-2025-06-14_000000.log
+ postgresql-2025-06-17_165425.log
+ postgresql-2025-06-18_000000.log
+ postgresql-2025-06-20_000000.log
+ postgresql-2025-06-20_131219.log
+ postgresql-2025-06-21_000000.log
+ postgresql-2025-06-22_005349.log
+ postgresql-2025-06-22_144008.log
+ postgresql-2025-06-23_000000.log
+ postgresql-2025-06-24_000000.log
+ postgresql-2025-06-26_003025.log
+ postgresql-2025-06-27_000000.log
+ postgresql-2025-06-27_021810.log
+ postgresql-2025-06-27_234944.log
+ postgresql-2025-06-28_000000.log
+ postgresql-2025-06-29_000000.log
+ postgresql-2025-07-03_000000.log
+ postgresql-2025-07-05_204943.log
+ postgresql-2025-07-05_214716.log
+ postgresql-2025-07-06_000000.log
+ postgresql-2025-07-08_000000.log
+ postgresql-2025-07-11_000000.log
+ postgresql-2025-07-11_000320.log
+ postgresql-2025-07-11_103849.log
+ postgresql-2025-07-12_000000.log
+ postgresql-2025-07-13_000000.log
+ postgresql-2025-07-14_000000.log
+ postgresql-2025-07-24_030442.log
+ postgresql-2025-07-25_000000.log
+ postgresql-2025-08-05_132738.log
+ postgresql-2025-08-06_000000.log
+ postgresql-2025-08-07_000000.log
+ postgresql-2025-08-12_000000.log
+ postgresql-2025-08-13_000000.log
+ postgresql-2025-08-16_010123.log
+ postgresql-2025-08-17_000000.log
+ postgresql-2025-08-24_185709.log
+ postgresql-2025-08-25_140135.log
+ postgresql-2025-08-26_000000.log
+ postgresql-2025-09-03_113244.log
+ postgresql-2025-09-04_000000.log
+ postgresql-2025-09-09_012840.log
+ postgresql-2025-09-10_000000.log
+ postgresql-2025-09-10_114906.log
+ postgresql-2025-09-11_000000.log
+ postgresql-2025-09-17_000000.log
+ postgresql-2025-09-18_000000.log
+ postgresql-2025-09-26_133630.log
+ postgresql-2025-09-27_000000.log
+ postgresql-2025-10-01_000000.log
+ postgresql-2025-10-01_020955.log
+ postgresql-2025-10-01_082852.log
+ postgresql-2025-10-02_000000.log
+ postgresql-2025-10-05_000000.log
+ postgresql-2025-10-06_223613.log
+ postgresql-2025-10-07_000000.log
+ postgresql-2025-10-08_000000.log
+ postgresql-2025-10-15_000000.log
+ postgresql-2025-10-20_131353.log
+ postgresql-2025-10-22_165916.log
+ postgresql-2025-10-23_000000.log
+ postgresql-2025-10-25_000000.log
+ postgresql-2025-10-27_133354.log
+ postgresql-2025-10-28_000000.log
+ postgresql-2025-10-29_000000.log
+ postgresql-2025-10-31_000000.log
+ postgresql-2025-11-04_000000.log
+ postgresql-2025-11-05_000000.log
+ postgresql-2025-11-06_115237.log
+ postgresql-2025-11-07_000000.log
+ postgresql-2025-11-08_114129.log
+ postgresql-2025-11-09_000000.log
+ postgresql-2025-11-14_000000.log
+ postgresql-2025-11-15_100129.log
+ postgresql-2025-11-16_000000.log
+ postgresql-2025-11-19_000000.log
+ postgresql-2025-11-19_005025.log
+ postgresql-2025-11-19_114001.log
+ postgresql-2025-11-20_000000.log
+ postgresql-2025-11-22_000000.log
+ postgresql-2025-11-25_000000.log
+ postgresql-2025-11-26_000000.log
+ postgresql-2025-11-27_000000.log
+ postgresql-2025-11-28_000000.log
+ postgresql-2025-12-03_000000.log
+ postgresql-2025-12-04_000000.log
+ postgresql-2025-12-05_000000.log
+ postgresql-2025-12-07_000000.log
+ postgresql-2025-12-10_000000.log
+ postgresql-2025-12-11_000000.log
+ postgresql-2025-12-12_000000.log
+ postgresql-2025-12-13_000000.log
+ postgresql-2025-12-17_000000.log
+ postgresql-2025-12-18_000000.log
+ postgresql-2025-12-18_170733.log
+ postgresql-2025-12-19_010453.log
+ postgresql-2025-12-20_000000.log
+ postgresql-2025-12-22_000000.log
+ postgresql-2025-12-23_000000.log
+ postgresql-2025-12-26_000000.log
+ postgresql-2025-12-28_000000.log
+ postgresql-2025-12-31_000000.log
+ postgresql-2026-01-03_000000.log
+ postgresql-2026-01-06_000000.log
+ postgresql-2026-01-07_000000.log
+ postgresql-2026-01-08_000000.log
+ postgresql-2026-01-08_150037.log
+ postgresql-2026-01-09_000000.log
+ postgresql-2026-01-10_000000.log
+ postgresql-2026-01-12_000000.log
+ postgresql-2026-01-13_000000.log
+ postgresql-2026-01-15_000000.log
+ postgresql-2026-01-16_000000.log
+ postgresql-2026-01-18_111625.log
+ postgresql-2026-01-19_002617.log
+ postgresql-2026-01-20_000000.log
+ postgresql-2026-01-23_000000.log
+ postgresql-2026-01-24_000000.log
+ postgresql-2026-01-30_000000.log
+ postgresql-2026-02-07_000000.log
+ postgresql-2026-02-10_000000.log
+ postgresql-2026-02-11_000000.log
+ postgresql-2026-02-13_000000.log
+ postgresql-2026-02-17_000000.log
+ postgresql-2026-02-25_000000.log
+ postgresql-2026-02-27_000000.log
+ postgresql-2026-03-06_000000.log
+ postgresql-2026-03-06_140444.log
+ postgresql-2026-03-07_000000.log
+ postgresql-2026-03-23_152125.log
+ postgresql-2026-03-24_000000.log
+ postgresql-2026-03-25_000000.log
+ postgresql-2026-03-27_000000.log
+ postgresql-2026-03-28_000000.log
+ postgresql-2026-04-01_183845.log
+ postgresql-2026-04-02_000000.log
+ postgresql-2026-04-03_000000.log
+ postgresql-2026-04-04_000000.log
+ postgresql-2026-04-07_000000.log
+ postgresql-2026-04-08_000000.log
+ postgresql-2026-04-09_000000.log
+ postgresql-2026-04-10_000000.log
+ postgresql-2026-04-14_000000.log
+ postgresql-2026-04-15_000000.log
+ postgresql-2026-04-17_000000.log
+ postgresql-2026-04-17_004434.log
+ postgresql-2026-04-18_000000.log
+ postgresql-2026-04-22_000000.log
+ postgresql-2026-04-23_000000.log
+ postgresql-2026-04-25_000000.log
+ postgresql-2026-04-30_000000.log
+ postgresql-2026-05-04_111403.log
+ postgresql-2026-05-05_000000.log
+ postgresql-2026-05-06_000000.log
+ postgresql-2026-05-07_000000.log
+ postgresql-2026-05-13_202000.log
+ postgresql-2026-05-14_000000.log
+ postgresql-2026-05-15_000000.log
+ postgresql-2026-05-15_013522.log
+ postgresql-2026-05-16_000000.log
+ postgresql-2026-05-22_000000.log
+ postgresql-2026-05-28_000000.log
+ postgresql-2026-05-30_000000.log
+ postgresql-2026-05-31_000000.log
+ postgresql-2026-06-05_000000.log
+ postgresql-2026-06-06_000000.log
+ postgresql-2026-06-10_000000.log
+ postgresql-2026-06-14_135031.log
+ postgresql-2026-06-15_000000.log
+ postgresql-2026-06-16_000000.log
+ postgresql-2026-06-23_000000.log
+ postgresql-2026-06-25_000000.log
+ postgresql-2026-07-04_000000.log
+ postgresql-2026-07-15_001544.log
+ postgresql-2026-07-15_035651.log
+ postgresql-2026-07-16_000000.log
+ postgresql-2026-08-15_154954.log
+ postgresql-2026-08-16_000000.log
+ postgresql-2026-08-30_144158.log
+ postgresql-2026-08-31_000000.log
+ postgresql-2026-09-15_130016.log
+ postgresql-2026-09-22_130240.log
+ postgresql-2026-09-23_000000.log
+ postgresql-2026-09-23_211859.log
+ postgresql-2026-09-24_000000.log
+ postgresql-2026-09-25_000000.log
+ postgresql-2026-09-26_000000.log
+ postgresql-2026-09-30_000000.log
+ postgresql-2026-10-06_003236.log
+ postgresql-2026-10-06_012549.log
+ postgresql-2026-10-06_110222.log
+ postgresql-2026-10-07_000000.log
+ postgresql-2026-10-08_000000.log
+ postgresql-2026-10-13_000000.log
+ postgresql-2026-10-13_202240.log
+ postgresql-2026-10-14_000000.log
+ postgresql-2026-10-15_000000.log
+ postgresql-2026-10-20_000000.log
+ postgresql-2026-10-21_000000.log
+ postgresql-2026-10-23_000000.log
+ postgresql-2026-10-24_000000.log
+ postgresql-2026-10-28_000000.log
+ postgresql-2026-10-29_000000.log
+ postgresql-2026-11-03_000000.log
+ postgresql-2026-11-04_000000.log
+ postgresql-2026-11-10_000000.log
+ postgresql-2026-11-11_000000.log
+ postgresql-2026-11-12_000000.log
+ postgresql-2026-11-14_124646.log
+ postgresql-2026-11-15_000000.log
+ postgresql-2026-11-19_000000.log
+ postgresql-2026-11-24_000000.log
+(234 rows)
+
+
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=# --=================================== 1.3 Настройка параметров журналирования  ==================
+
+Computer_Courses=#
+Computer_Courses=# ALTER SYSTEM SET logging_collector = on;
+ALTER SYSTEM
+Computer_Courses=# ALTER SYSTEM SET log_destination = 'stderr,csvlog';
+ALTER SYSTEM
+Computer_Courses=# ALTER SYSTEM SET log_line_prefix = '%m [%p] %u@%d ';
+ALTER SYSTEM
+Computer_Courses=# ALTER SYSTEM SET log_min_duration_statement = '1s';
+ALTER SYSTEM
+Computer_Courses=# ALTER SYSTEM SET log_min_messages = 'warning';
+ALTER SYSTEM
+Computer_Courses=# ALTER SYSTEM SET log_lock_waits = on;
+ALTER SYSTEM
+Computer_Courses=# ALTER SYSTEM SET log_statement = 'ddl';
+ALTER SYSTEM
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=# --========================== Применить изменения ================
+
+Computer_Courses=# SELECT pg_reload_conf();
+ pg_reload_conf
+----------------
+ t
+(1 row)
+
+
+Computer_Courses=# --============================== 1.4 Настройка ротации журналов ================
+
+Computer_Courses=#
+Computer_Courses=# -- Новый файл каждый день
+
+Computer_Courses=# ALTER SYSTEM SET log_filename = 'postgresql-%Y-%m-%d.log';
+ALTER SYSTEM
+Computer_Courses=# -- Или ротация по размеру: 100 MB
+
+Computer_Courses=# ALTER SYSTEM SET log_rotation_size = '100MB';
+ALTER SYSTEM
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=# --=================================================== 1.5 Действия для проверки логирования ====================
+
+Computer_Courses=# CREATE TABLE log_test (id int);
+NOTICE:  DDL command detected: CREATE TABLE
+CREATE TABLE
+Computer_Courses=# DROP TABLE log_test;
+NOTICE:  DDL command detected: DROP TABLE
+DROP TABLE
+Computer_Courses=# SELECT pg_sleep(2);
+ pg_sleep
+----------
+
+(1 row)
+
+
+Computer_Courses=# -- Не должно логироваться (быстрый запрос, не DDL)
+
+Computer_Courses=# SELECT 1;
+ ?column?
+----------
+        1
+(1 row)
+
+
+Computer_Courses=# -- Ошибка - всегда логируется
+
+Computer_Courses=# SELECT * FROM nonexistent_table;
+ERROR:  relation "nonexistent_table" does not exist
+LINE 1: SELECT * FROM nonexistent_table;
+                      ^
+Computer_Courses=# --=========================================== 1.6 Поиск сообщений в журнале ====================
+
+Computer_Courses=#
+Computer_Courses=# --- finding the record of pg_sleep
+Computer_Courses=# grep "pg_sleep" /var/lib/postgresql/16/main/log/postgresql-*.log
+Computer_Courses-# ;
+ERROR:  syntax error at or near "grep"
+LINE 1: grep "pg_sleep" /var/lib/postgresql/16/main/log/postgresql-*...
+        ^
+Computer_Courses=#
+Computer_Courses=# SELECT pg_current_logfile();
+          pg_current_logfile
+--------------------------------------
+ log/postgresql-2026-11-24_113910.log
+(1 row)
+
+
+Computer_Courses=# SELECT pg_read_file(pg_current_logfile()) AS log_content \gset
+Computer_Courses=# SELECT regexp_matches(:'log_content', '.*pg_sleep.*', 'g');
+                                                                                                                                             regexp_matches
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ {"2026-11-24 11:41:02.121 MSK [1400] postgres@Computer_Courses LOG:  statement: ALTER SYSTEM SET log_filename = 'postgresql-%Y-%m-%d.log';\r                                                                                                                                                           +
+ 2026-11-24 11:41:56.835 MSK [1400] postgres@Computer_Courses LOG:  statement: ALTER SYSTEM SET log_rotation_size = '100MB';\r                                                                                                                                                                          +
+ 2026-11-24 11:43:21.749 MSK [1400] postgres@Computer_Courses LOG:  statement: CREATE TABLE log_test (id int);\r                                                                                                                                                                                        +
+ 2026-11-24 11:43:27.484 MSK [1400] postgres@Computer_Courses LOG:  statement: DROP TABLE log_test;\r                                                                                                                                                                                                   +
+ 2026-11-24 11:43:28.632 MSK [7080] @ LOG:  checkpoint starting: time\r                                                                                                                                                                                                                                 +
+ 2026-11-24 11:43:30.714 MSK [7080] @ LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.006 s, sync=0.022 s, total=2.083 s; sync files=16, longest=0.006 s, average=0.002 s; distance=99 kB, estimate=99 kB; lsn=1/2480A9A8, redo lsn=1/2480A950\r+
+ 2026-11-24 11:43:48.519 MSK [1400] postgres@Computer_Courses LOG:  duration: 2032.463 ms  statement: SELECT pg_sleep(2);\r                                                                                                                                                                             +
+ 2026-11-24 11:44:55.554 MSK [1400] postgres@Computer_Courses ERROR:  relation \"nonexistent_table\" does not exist at character 15\r                                                                                                                                                                   +
+ 2026-11-24 11:44:55.554 MSK [1400] postgres@Computer_Courses STATEMENT:  SELECT * FROM nonexistent_table;\r                                                                                                                                                                                            +
+ 2026-11-24 11:47:18.419 MSK [1400] postgres@Computer_Courses ERROR:  syntax error at or near \"grep\" at character 1\r                                                                                                                                                                                 +
+ 2026-11-24 11:47:18.419 MSK [1400] postgres@Computer_Courses STATEMENT:  grep \"pg_sleep\" /var/lib/postgresql/16/main/log/postgresql-*.log\r                                                                                                                                                          +
+         ;\r                                                                                                                                                                                                                                                                                            +
+ 2026-11-24 11:57:06.756 MSK [16832] postgres@Coumputer_Courses FATAL:  database \"Coumputer_Courses\" does not exist\r                                                                                                                                                                                 +
+ "}
+(1 row)
+
+
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=# --=========================================== Часть 2. Статистика сервера ====================
+
+Computer_Courses=# SELECT
+Computer_Courses-#     schemaname,
+Computer_Courses-#     relname,
+Computer_Courses-#     seq_scan,
+Computer_Courses-#     seq_tup_read,
+Computer_Courses-#     idx_scan,
+Computer_Courses-#     n_tup_ins,
+Computer_Courses-#     n_tup_upd,
+Computer_Courses-#     n_tup_del,
+Computer_Courses-#     n_live_tup,
+Computer_Courses-#     n_dead_tup,
+Computer_Courses-#     last_vacuum,
+Computer_Courses-#     last_autovacuum
+Computer_Courses-# FROM pg_stat_all_tables
+Computer_Courses-# WHERE schemaname = 'public'
+Computer_Courses-# ORDER BY relname;
+ schemaname |          relname          | seq_scan | seq_tup_read | idx_scan | n_tup_ins | n_tup_upd | n_tup_del | n_live_tup | n_dead_tup | last_vacuum | last_autovacuum
+------------+---------------------------+----------+--------------+----------+-----------+-----------+-----------+------------+------------+-------------+-----------------
+ public     | building                  |        4 |           16 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | category                  |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | classroom                 |        3 |           15 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | country                   |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | country_no_index          |        0 |            0 |          |         0 |         0 |         0 |          0 |          0 |             |
+ public     | country_with_index        |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | course                    |        9 |           45 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | course_dependenc          |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | coursetheme               |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | direction                 |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | equipment                 |        5 |           25 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | func_lab                  |       10 |           21 |        4 |         5 |         2 |         0 |          4 |          3 |             |
+ public     | lesson                    |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | lesson_attendance         |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | lesson_reason             |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | lesson_replacment         |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | lock_lab                  |        2 |            3 |       15 |         3 |        15 |         0 |          3 |         15 |             |
+ public     | mv_equipment_yearly_stats |        0 |            0 |          |         0 |         0 |         0 |          0 |          0 |             |
+ public     | mvcc_lab                  |       12 |           14 |       34 |         6 |        19 |         4 |          2 |         23 |             |
+ public     | mycountry                 |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | myteacher                 |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_2023_01          |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_2023_02          |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_2023_03          |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_2023_04          |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_2024_01          |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_2024_02          |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_2024_03          |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_2024_04          |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_default          |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_normal           |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_partitioned      |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | payments_temp             |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | status                    |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | student                   |        1 |           14 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | student_plan              |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | studentperformance        |        1 |            5 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | teacher                   |        2 |           16 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | teacher_direction         |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | teacher_no_index          |        0 |            0 |          |         0 |         0 |         0 |          0 |          0 |             |
+ public     | teacher_with_index        |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | trigger_audit             |        4 |           21 |        0 |        11 |         0 |         0 |         11 |          0 |             |
+ public     | trigger_lab               |        4 |           11 |        5 |         5 |        10 |         1 |          4 |         11 |             |
+ public     | type_equipment            |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+ public     | workstation               |        0 |            0 |        0 |         0 |         0 |         0 |          0 |          0 |             |
+(45 rows)
+
+
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=# --=========================================== 2.1 Действия, влияющие на статистику ====================
+
+Computer_Courses=# DROP TABLE IF EXISTS stat_test;
+NOTICE:  DDL command detected: DROP TABLE
+NOTICE:  table "stat_test" does not exist, skipping
+DROP TABLE
+Computer_Courses=# CREATE TABLE stat_test (id serial PRIMARY KEY, val int);
+NOTICE:  DDL command detected: CREATE TABLE
+CREATE TABLE
+Computer_Courses=# INSERT INTO stat_test (val)
+Computer_Courses-# SELECT generate_series(1, 1000);
+INSERT 0 1000
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=# --we are doing update on these all 1000 rows.
+Computer_Courses=#
+Computer_Courses=# UPDATE stat_test SET val = val + 1 WHERE id <= 100;
+UPDATE 100
+Computer_Courses=# DELETE FROM stat_test WHERE id <= 50;
+DELETE 50
+Computer_Courses=# SELECT count(*) FROM stat_test;
+ count
+-------
+   950
+(1 row)
+
+
+Computer_Courses=# SELECT * FROM stat_test WHERE id = 500;
+ id  | val
+-----+-----
+ 500 | 500
+(1 row)
+
+
+Computer_Courses=# SELECT seq_scan, idx_scan, n_tup_ins, n_tup_upd, n_tup_del, n_dead_tup
+Computer_Courses-# FROM pg_stat_all_tables
+Computer_Courses-# WHERE relname = 'stat_test';
+ seq_scan | idx_scan | n_tup_ins | n_tup_upd | n_tup_del | n_dead_tup
+----------+----------+-----------+-----------+-----------+------------
+        2 |        3 |      1000 |       100 |        50 |          0
+(1 row)
+
+
+Computer_Courses=# SELECT seq_scan, idx_scan, n_tup_ins, n_tup_upd, n_tup_del, n_dead_tup
+Computer_Courses-# FROM pg_stat_all_tables
+Computer_Courses-# WHERE relname = 'stat_test';
+ seq_scan | idx_scan | n_tup_ins | n_tup_upd | n_tup_del | n_dead_tup
+----------+----------+-----------+-----------+-----------+------------
+        2 |        3 |      1000 |       100 |        50 |          0
+(1 row)
+
+
+Computer_Courses=# --========================================= неиспользуемых индексов ====================
+
+Computer_Courses=# SELECT
+Computer_Courses-#     schemaname,
+Computer_Courses-#     relname,
+Computer_Courses-#     indexrelname,
+Computer_Courses-#     idx_scan,
+Computer_Courses-#     idx_tup_read,
+Computer_Courses-#     idx_tup_fetch,
+Computer_Courses-#     pg_size_pretty(pg_relation_size(indexrelid)) AS index_size
+Computer_Courses-# FROM pg_stat_user_indexes
+Computer_Courses-# WHERE idx_scan = 0
+Computer_Courses-# ORDER BY pg_relation_size(indexrelid) DESC;
+ schemaname |      relname       |           indexrelname            | idx_scan | idx_tup_read | idx_tup_fetch | index_size
+------------+--------------------+-----------------------------------+----------+--------------+---------------+------------
+ public     | teacher_with_index | idx_teacher_name                  |        0 |            0 |             0 | 94 MB
+ public     | teacher_with_index | idx_teacher_lastname              |        0 |            0 |             0 | 68 MB
+ public     | payments_normal    | payments_normal_pkey              |        0 |            0 |             0 | 33 MB
+ public     | payments_normal    | idx_payments_normal_date          |        0 |            0 |             0 | 11 MB
+ public     | payments_normal    | idx_payments_normal_userid        |        0 |            0 |             0 | 6952 kB
+ public     | teacher_with_index | idx_teacher_countryid             |        0 |            0 |             0 | 6312 kB
+ public     | payments_2023_03   | payments_2023_03_user_id_idx      |        0 |            0 |             0 | 544 kB
+ public     | payments_2024_01   | payments_2024_01_user_id_idx      |        0 |            0 |             0 | 544 kB
+ public     | payments_2024_03   | payments_2024_03_user_id_idx      |        0 |            0 |             0 | 536 kB
+ public     | payments_2023_01   | payments_2023_01_user_id_idx      |        0 |            0 |             0 | 536 kB
+ public     | payments_2023_04   | payments_2023_04_user_id_idx      |        0 |            0 |             0 | 528 kB
+ public     | payments_2024_02   | payments_2024_02_user_id_idx      |        0 |            0 |             0 | 520 kB
+ public     | payments_2023_02   | payments_2023_02_user_id_idx      |        0 |            0 |             0 | 512 kB
+ public     | payments_2024_03   | payments_2024_03_payment_date_idx |        0 |            0 |             0 | 512 kB
+ public     | payments_2023_03   | payments_2023_03_payment_date_idx |        0 |            0 |             0 | 512 kB
+ public     | payments_2024_01   | payments_2024_01_payment_date_idx |        0 |            0 |             0 | 504 kB
+ public     | payments_2023_01   | payments_2023_01_payment_date_idx |        0 |            0 |             0 | 504 kB
+ public     | payments_2023_04   | payments_2023_04_payment_date_idx |        0 |            0 |             0 | 496 kB
+ public     | payments_2024_02   | payments_2024_02_payment_date_idx |        0 |            0 |             0 | 464 kB
+ public     | payments_2023_02   | payments_2023_02_payment_date_idx |        0 |            0 |             0 | 456 kB
+ public     | equipment          | pk_equipment                      |        0 |            0 |             0 | 80 kB
+ public     | classroom          | pk_classroom                      |        0 |            0 |             0 | 56 kB
+ public     | type_equipment     | pk_type_equipment                 |        0 |            0 |             0 | 40 kB
+ public     | course_dependenc   | pk_course_dependenc               |        0 |            0 |             0 | 16 kB
+ public     | country_with_index | idx_country_codenumber            |        0 |            0 |             0 | 16 kB
+ public     | payments_2024_04   | payments_2024_04_payment_date_idx |        0 |            0 |             0 | 16 kB
+ public     | payments_2024_04   | payments_2024_04_user_id_idx      |        0 |            0 |             0 | 16 kB
+ public     | payments_temp      | payments_temp_payment_date_idx    |        0 |            0 |             0 | 16 kB
+ public     | payments_temp      | payments_temp_user_id_idx         |        0 |            0 |             0 | 16 kB
+ public     | payments_default   | payments_default_payment_date_idx |        0 |            0 |             0 | 16 kB
+ public     | payments_default   | payments_default_user_id_idx      |        0 |            0 |             0 | 16 kB
+ public     | trigger_audit      | trigger_audit_pkey                |        0 |            0 |             0 | 16 kB
+ public     | country            | pk_country                        |        0 |            0 |             0 | 16 kB
+ public     | teacher            | pk_teacher                        |        0 |            0 |             0 | 16 kB
+ public     | direction          | pk_direction                      |        0 |            0 |             0 | 16 kB
+ public     | teacher_direction  | pk_teacher_direction              |        0 |            0 |             0 | 16 kB
+ public     | lesson             | pk_lesson                         |        0 |            0 |             0 | 16 kB
+ public     | course             | pk_course                         |        0 |            0 |             0 | 16 kB
+ public     | coursetheme        | pk_course_theme                   |        0 |            0 |             0 | 16 kB
+ public     | category           | pk_category                       |        0 |            0 |             0 | 16 kB
+ public     | student            | pk_student                        |        0 |            0 |             0 | 16 kB
+ public     | studentperformance | pk_student_course                 |        0 |            0 |             0 | 16 kB
+ public     | student_plan       | pk_student_plan                   |        0 |            0 |             0 | 16 kB
+ public     | lesson_reason      | pk_lesson_reason                  |        0 |            0 |             0 | 16 kB
+ public     | building           | pk_building                       |        0 |            0 |             0 | 16 kB
+ public     | workstation        | pk_workstation                    |        0 |            0 |             0 | 16 kB
+ public     | status             | pk_status                         |        0 |            0 |             0 | 16 kB
+ public     | lesson_replacment  | pk_lesson_replacment              |        0 |            0 |             0 | 16 kB
+ public     | lesson_replacment  | uq_lesson_replacement             |        0 |            0 |             0 | 16 kB
+ public     | lesson_attendance  | pk_lesson_attendance              |        0 |            0 |             0 | 16 kB
+ public     | mycountry          | mycountry_pkey                    |        0 |            0 |             0 | 8192 bytes
+ public     | mycountry          | mycountry_codenumber_key          |        0 |            0 |             0 | 8192 bytes
+ public     | myteacher          | myteacher_pkey                    |        0 |            0 |             0 | 8192 bytes
+(53 rows)
+
+
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#
+Computer_Courses=#

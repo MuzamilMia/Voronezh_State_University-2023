@@ -1,0 +1,3 @@
+obj\Debug\net9.0/Books.cs \
+obj\Debug\net9.0/BooksGrpc.cs: C:/Users/Muzamil Mia/.nuget/packages/grpc.tools/2.86.0/build/native/include/google/protobuf/timestamp.proto\
+ ../BookStore.Service/Protos/books.proto

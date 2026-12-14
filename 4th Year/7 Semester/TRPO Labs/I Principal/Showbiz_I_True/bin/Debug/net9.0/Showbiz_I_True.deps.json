@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Showbiz_I_True/1.0.0": {
+        "runtime": {
+          "Showbiz_I_True.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Showbiz_I_True/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

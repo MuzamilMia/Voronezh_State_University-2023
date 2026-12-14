@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceLibrary", "SpaceLibrary.csproj", "{5A5DAF2A-5883-45FA-9AA1-B100E5B67D26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceLibrary.Tests", "..\SpaceLibrary.Tests\SpaceLibrary.Tests.csproj", "{649254E3-6CCA-4ADC-A1C7-443E434A64CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5A5DAF2A-5883-45FA-9AA1-B100E5B67D26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A5DAF2A-5883-45FA-9AA1-B100E5B67D26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A5DAF2A-5883-45FA-9AA1-B100E5B67D26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A5DAF2A-5883-45FA-9AA1-B100E5B67D26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{649254E3-6CCA-4ADC-A1C7-443E434A64CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{649254E3-6CCA-4ADC-A1C7-443E434A64CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{649254E3-6CCA-4ADC-A1C7-443E434A64CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{649254E3-6CCA-4ADC-A1C7-443E434A64CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {945598A0-238F-4DAC-91BF-E66F8B9EAECB}
+	EndGlobalSection
+EndGlobal

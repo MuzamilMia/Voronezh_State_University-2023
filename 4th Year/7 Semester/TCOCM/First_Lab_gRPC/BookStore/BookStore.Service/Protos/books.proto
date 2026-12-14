@@ -1,0 +1,58 @@
+﻿syntax = "proto3";
+
+import "google/protobuf/timestamp.proto";
+
+option csharp_namespace = "BookStore.Service.Grpc";
+
+package books;
+
+service BooksGrpc {
+  rpc GetBooks (GetBooksRequest) returns (GetBooksReply);
+  rpc GetBookById (GetBookByIdRequest) returns (BookReply);
+  rpc CreateBook (CreateBookRequest) returns (CreateBookReply);
+  rpc DeleteBook (DeleteBookRequest) returns (DeleteBookReply);
+}
+
+message GetBooksRequest {}
+
+message GetBooksReply {
+  repeated BookReply books = 1;
+}
+
+message GetBookByIdRequest {
+  int32 book_id = 1;
+}
+
+message CreateBookRequest {
+  string title = 1;
+  string author = 2;
+  string price = 3;
+  int32 quantity = 4;
+  int32 type_id = 5;
+  int32 user_id = 6;
+}
+
+message CreateBookReply {
+  int32 book_id = 1;
+}
+
+message DeleteBookRequest {
+  int32 book_id = 1;
+}
+
+message DeleteBookReply {
+  bool success = 1;
+}
+
+message BookReply {
+  int32 book_id = 1;
+  string title = 2;
+  string author = 3;
+  string price = 4;
+  int32 quantity = 5;
+  google.protobuf.Timestamp create_date = 6;
+  int32 type_id = 7;
+  string type_name = 8;
+  int32 user_id = 9;
+  string user_name = 10;
+}

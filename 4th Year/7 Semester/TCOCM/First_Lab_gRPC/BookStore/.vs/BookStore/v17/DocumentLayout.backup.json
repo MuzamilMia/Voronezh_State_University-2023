@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Muzamil Mia\\Desktop\\TCOCM\\First_Lab_gRPC\\BookStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1200AAD3-436A-495C-89BC-90574B42B242}|BookStore.Service\\BookStore.Service.csproj|c:\\users\\muzamil mia\\desktop\\tcocm\\first_lab_grpc\\bookstore\\bookstore.service\\grpc\\booksgrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1200AAD3-436A-495C-89BC-90574B42B242}|BookStore.Service\\BookStore.Service.csproj|solutionrelative:bookstore.service\\grpc\\booksgrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1200AAD3-436A-495C-89BC-90574B42B242}|BookStore.Service\\BookStore.Service.csproj|c:\\users\\muzamil mia\\desktop\\tcocm\\first_lab_grpc\\bookstore\\bookstore.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1200AAD3-436A-495C-89BC-90574B42B242}|BookStore.Service\\BookStore.Service.csproj|solutionrelative:bookstore.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E9F439C-CF41-4692-B8AD-19AFEF2B2F33}|BookStore.GrpcClientServer\\BookStore.GrpcClientServer.csproj|c:\\users\\muzamil mia\\desktop\\tcocm\\first_lab_grpc\\bookstore\\bookstore.grpcclientserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E9F439C-CF41-4692-B8AD-19AFEF2B2F33}|BookStore.GrpcClientServer\\BookStore.GrpcClientServer.csproj|solutionrelative:bookstore.grpcclientserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksGrpcService.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TCOCM\\First_Lab_gRPC\\BookStore\\BookStore.Service\\Grpc\\BooksGrpcService.cs",
+              "RelativeDocumentMoniker": "BookStore.Service\\Grpc\\BooksGrpcService.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TCOCM\\First_Lab_gRPC\\BookStore\\BookStore.Service\\Grpc\\BooksGrpcService.cs",
+              "RelativeToolTip": "BookStore.Service\\Grpc\\BooksGrpcService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T09:15:51.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TCOCM\\First_Lab_gRPC\\BookStore\\BookStore.Service\\Program.cs",
+              "RelativeDocumentMoniker": "BookStore.Service\\Program.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TCOCM\\First_Lab_gRPC\\BookStore\\BookStore.Service\\Program.cs",
+              "RelativeToolTip": "BookStore.Service\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T09:12:20.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TCOCM\\First_Lab_gRPC\\BookStore\\BookStore.GrpcClientServer\\Program.cs",
+              "RelativeDocumentMoniker": "BookStore.GrpcClientServer\\Program.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TCOCM\\First_Lab_gRPC\\BookStore\\BookStore.GrpcClientServer\\Program.cs",
+              "RelativeToolTip": "BookStore.GrpcClientServer\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T22:10:12.422Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

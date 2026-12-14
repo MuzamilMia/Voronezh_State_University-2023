@@ -1,0 +1,23 @@
+Second lab:
+For docker that it is running or not:
+	docker ps
+	docker start kafka
+
+
+
+Terminal 1
+-------------------------------------------
+cd "C:\Users\Muzamil Mia\Desktop\TCOCM\second_Lab_Kafka\BookStore"
+dotnet run --project BookStore.Service --launch-profile https
+
+
+
+Terminal 2
+--------------------------------------------
+cd "C:\Users\Muzamil Mia\Desktop\TCOCM\second_Lab_Kafka\BookStore"
+dotnet run --project NotificationService
+
+
+
+
+launch-profile https

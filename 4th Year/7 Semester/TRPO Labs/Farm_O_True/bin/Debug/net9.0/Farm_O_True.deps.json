@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Farm_O_True/1.0.0": {
+        "runtime": {
+          "Farm_O_True.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Farm_O_True/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

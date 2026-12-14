@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_False\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52DFE4E3-8BCE-40A2-8EDD-F0C39DB74DF5}|..\\Auto_DP_True\\Auto_DP_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\dp principal\\auto_dp_true\\vehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC933CC9-CB42-4CF6-8097-91092D4C7794}|Auto_DP_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\dp principal\\auto_dp_false\\autosalon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC933CC9-CB42-4CF6-8097-91092D4C7794}|Auto_DP_False.csproj|solutionrelative:autosalon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DFE4E3-8BCE-40A2-8EDD-F0C39DB74DF5}|..\\Auto_DP_True\\Auto_DP_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\dp principal\\auto_dp_true\\autosalon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC933CC9-CB42-4CF6-8097-91092D4C7794}|Auto_DP_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\dp principal\\auto_dp_false\\vehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC933CC9-CB42-4CF6-8097-91092D4C7794}|Auto_DP_False.csproj|solutionrelative:vehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DFE4E3-8BCE-40A2-8EDD-F0C39DB74DF5}|..\\Auto_DP_True\\Auto_DP_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\dp principal\\auto_dp_true\\ivehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC933CC9-CB42-4CF6-8097-91092D4C7794}|Auto_DP_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\dp principal\\auto_dp_false\\information.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CC933CC9-CB42-4CF6-8097-91092D4C7794}|Auto_DP_False.csproj|solutionrelative:information.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC933CC9-CB42-4CF6-8097-91092D4C7794}|Auto_DP_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\dp principal\\auto_dp_false\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC933CC9-CB42-4CF6-8097-91092D4C7794}|Auto_DP_False.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DFE4E3-8BCE-40A2-8EDD-F0C39DB74DF5}|..\\Auto_DP_True\\Auto_DP_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\dp principal\\auto_dp_true\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Information.txt",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_False\\Information.txt",
+              "RelativeDocumentMoniker": "Information.txt",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_False\\Information.txt",
+              "RelativeToolTip": "Information.txt",
+              "ViewState": "AgIAAAMAAAAAMTMzMzP7vwkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-07T07:43:53.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AutoSalon.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_True\\AutoSalon.cs",
+              "RelativeDocumentMoniker": "..\\Auto_DP_True\\AutoSalon.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_True\\AutoSalon.cs",
+              "RelativeToolTip": "..\\Auto_DP_True\\AutoSalon.cs",
+              "ViewState": "AgIAAAEAAACAMjMzMzMbwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T21:13:45.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Vehicles.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_True\\Vehicles.cs",
+              "RelativeDocumentMoniker": "..\\Auto_DP_True\\Vehicles.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_True\\Vehicles.cs",
+              "RelativeToolTip": "..\\Auto_DP_True\\Vehicles.cs",
+              "ViewState": "AgIAABAAAACAmJmZmZkrwBgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T21:12:41.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IVehicle.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_True\\IVehicle.cs",
+              "RelativeDocumentMoniker": "..\\Auto_DP_True\\IVehicle.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_True\\IVehicle.cs",
+              "RelativeToolTip": "..\\Auto_DP_True\\IVehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T21:12:19.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_True\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Auto_DP_True\\Program.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_True\\Program.cs",
+              "RelativeToolTip": "..\\Auto_DP_True\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T21:12:02.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AutoSalon.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_False\\AutoSalon.cs",
+              "RelativeDocumentMoniker": "AutoSalon.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_False\\AutoSalon.cs",
+              "RelativeToolTip": "AutoSalon.cs",
+              "ViewState": "AgIAAAgAAACAVWZmZmYCwAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T21:10:04.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vehicles.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_False\\Vehicles.cs",
+              "RelativeDocumentMoniker": "Vehicles.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_False\\Vehicles.cs",
+              "RelativeToolTip": "Vehicles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T21:09:47.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_False\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\DP Principal\\Auto_DP_False\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T21:09:30.859Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

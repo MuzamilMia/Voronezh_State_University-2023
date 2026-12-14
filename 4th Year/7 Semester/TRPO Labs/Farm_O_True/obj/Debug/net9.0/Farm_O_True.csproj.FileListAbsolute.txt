@@ -1,0 +1,14 @@
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\bin\Debug\net9.0\Farm_O_True.exe
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\bin\Debug\net9.0\Farm_O_True.deps.json
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\bin\Debug\net9.0\Farm_O_True.runtimeconfig.json
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\bin\Debug\net9.0\Farm_O_True.dll
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\bin\Debug\net9.0\Farm_O_True.pdb
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\obj\Debug\net9.0\Farm_O_True.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\obj\Debug\net9.0\Farm_O_True.AssemblyInfoInputs.cache
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\obj\Debug\net9.0\Farm_O_True.AssemblyInfo.cs
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\obj\Debug\net9.0\Farm_O_True.csproj.CoreCompileInputs.cache
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\obj\Debug\net9.0\Farm_O_True.dll
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\obj\Debug\net9.0\refint\Farm_O_True.dll
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\obj\Debug\net9.0\Farm_O_True.pdb
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\obj\Debug\net9.0\Farm_O_True.genruntimeconfig.cache
+C:\Users\Muzamil Mia\Desktop\TRPO Labs\Farm_O_True\obj\Debug\net9.0\ref\Farm_O_True.dll

@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_False\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16BE3F5B-8DF6-4E0C-ADEE-6358B585B9AA}|..\\Physics_D_True\\Physics_D_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\d principal\\physics_d_true\\reactorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16BE3F5B-8DF6-4E0C-ADEE-6358B585B9AA}|..\\Physics_D_True\\Physics_D_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\d principal\\physics_d_true\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FACD639D-1872-4CF9-8184-0E813473A3FB}|Physics_D_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\d principal\\physics_d_false\\reactorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FACD639D-1872-4CF9-8184-0E813473A3FB}|Physics_D_False.csproj|solutionrelative:reactorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FACD639D-1872-4CF9-8184-0E813473A3FB}|Physics_D_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\d principal\\physics_d_false\\coolingcomponents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FACD639D-1872-4CF9-8184-0E813473A3FB}|Physics_D_False.csproj|solutionrelative:coolingcomponents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16BE3F5B-8DF6-4E0C-ADEE-6358B585B9AA}|..\\Physics_D_True\\Physics_D_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\d principal\\physics_d_true\\components.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FACD639D-1872-4CF9-8184-0E813473A3FB}|Physics_D_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\d principal\\physics_d_false\\information.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FACD639D-1872-4CF9-8184-0E813473A3FB}|Physics_D_False.csproj|solutionrelative:information.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16BE3F5B-8DF6-4E0C-ADEE-6358B585B9AA}|..\\Physics_D_True\\Physics_D_True.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\d principal\\physics_d_true\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FACD639D-1872-4CF9-8184-0E813473A3FB}|Physics_D_False.csproj|c:\\users\\muzamil mia\\desktop\\trpo labs\\d principal\\physics_d_false\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FACD639D-1872-4CF9-8184-0E813473A3FB}|Physics_D_False.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReactorController.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_True\\ReactorController.cs",
+              "RelativeDocumentMoniker": "..\\Physics_D_True\\ReactorController.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_True\\ReactorController.cs",
+              "RelativeToolTip": "..\\Physics_D_True\\ReactorController.cs",
+              "ViewState": "AgIAAAAAAAAAMzMzMzMbwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T08:40:48.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Interfaces.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_True\\Interfaces.cs",
+              "RelativeDocumentMoniker": "..\\Physics_D_True\\Interfaces.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_True\\Interfaces.cs",
+              "RelativeToolTip": "..\\Physics_D_True\\Interfaces.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T08:40:41.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Components.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_True\\Components.cs",
+              "RelativeDocumentMoniker": "..\\Physics_D_True\\Components.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_True\\Components.cs",
+              "RelativeToolTip": "..\\Physics_D_True\\Components.cs",
+              "ViewState": "AgIAAAEAAACcYWZmZmYUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T08:40:12.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReactorController.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_False\\ReactorController.cs",
+              "RelativeDocumentMoniker": "ReactorController.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_False\\ReactorController.cs",
+              "RelativeToolTip": "ReactorController.cs",
+              "ViewState": "AgIAABcAAAAAlZmZmZkkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T08:39:56.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CoolingComponents.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_False\\CoolingComponents.cs",
+              "RelativeDocumentMoniker": "CoolingComponents.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_False\\CoolingComponents.cs",
+              "RelativeToolTip": "CoolingComponents.cs",
+              "ViewState": "AgIAAAYAAACA/f////8PwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T08:39:40.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Information.txt",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_False\\Information.txt",
+              "RelativeDocumentMoniker": "Information.txt",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_False\\Information.txt",
+              "RelativeToolTip": "Information.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-28T07:46:19.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_True\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Physics_D_True\\Program.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_True\\Program.cs",
+              "RelativeToolTip": "..\\Physics_D_True\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T19:54:54.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_False\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Muzamil Mia\\Desktop\\TRPO Labs\\D Principal\\Physics_D_False\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T19:54:53.895Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+For the first lab
+=========
+Terminal 1
+cd "C:\Users\Muzamil Mia\Desktop\TCOCM\First_Lab_gRPC\BookStore"
+dotnet run --project BookStore.Service --launch-profile https
+
+We can see from the terminal or through the test menu.
+Terminal 2
+-----------
+cd "C:\Users\Muzamil Mia\Desktop\TCOCM\First_Lab_gRPC\BookStore"
+dotnet test BookStore.IntegrationTests\BookStore.IntegrationTests.csproj
+
+dotnet test BookStore.IntegrationTests\BookStore.IntegrationTests.csproj --filter "FullyQualifiedName~GrpcBooksTests"
+
+==========================================
+Through two microservices. 
+
+----Terminal 1
+dotnet run --project BookStore.Service --launch-profile https
+----Terminal 2
+dotnet run --project BookStore.GrpcClientServer
+
+
+
